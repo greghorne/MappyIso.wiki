@@ -1,7 +1,14 @@
-Welcome to the MappyAysnc wiki!
+Scope:  Display a map with geospatial analytics.
 
-Scope: Display a map and use extensive asynchronous coding wherever possible.
+Goal:   Use extensive asynchronous coding wherever possible.
 
-Tech Stack:
-* Rails 5
+
+Todo:
+
+* Granular demographic data
+* Bing Maps' isochrone capabilities
+* R360 isochrone capabilities
+* Other isochrone providers
+
+
 
